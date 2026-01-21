@@ -1,0 +1,139 @@
+{
+  "common": {
+    "save": "儲存",
+    "cancel": "取消",
+    "delete": "刪除",
+    "edit": "編輯",
+    "add": "新增",
+    "confirm": "確認",
+    "back": "返回",
+    "search": "搜尋",
+    "loading": "載入中...",
+    "noData": "無資料",
+    "success": "成功",
+    "error": "錯誤",
+    "logout": "登出"
+  },
+  "nav": {
+    "dashboard": "儀表板",
+    "employees": "員工管理",
+    "tables": "桌位設定",
+    "menu": "菜單管理",
+    "qrcode": "QRCode",
+    "dailyReport": "每日報表",
+    "monthlyReport": "每月報表",
+    "schedule": "排班管理",
+    "salary": "薪資管理",
+    "pos": "POS結帳",
+    "myHours": "我的工時",
+    "mySchedule": "我的班表"
+  },
+  "auth": {
+    "selectEmployee": "請選擇身份",
+    "login": "登入",
+    "welcome": "歡迎"
+  },
+  "admin": {
+    "employee": {
+      "title": "員工管理",
+      "name": "姓名",
+      "role": "角色",
+      "hourlyWage": "時薪",
+      "status": "狀態",
+      "owner": "老闆",
+      "staff": "員工",
+      "active": "在職",
+      "archived": "已封存",
+      "addEmployee": "新增員工",
+      "editEmployee": "編輯員工",
+      "archive": "封存"
+    },
+    "table": {
+      "title": "桌位設定",
+      "tableNumber": "桌號",
+      "addTable": "新增桌位",
+      "batchAdd": "批次新增",
+      "count": "數量",
+      "startFrom": "起始桌號"
+    },
+    "menu": {
+      "title": "菜單管理",
+      "name": "品項名稱",
+      "price": "價格",
+      "category": "分類",
+      "available": "供應中",
+      "unavailable": "暫停供應",
+      "addItem": "新增品項",
+      "editItem": "編輯品項"
+    },
+    "qrcode": {
+      "title": "桌位QRCode",
+      "generate": "產生",
+      "download": "下載",
+      "preview": "預覽"
+    },
+    "report": {
+      "dailyTitle": "每日營收報表",
+      "monthlyTitle": "每月營收報表",
+      "totalRevenue": "總營收",
+      "totalOrders": "總訂單數",
+      "avgOrderValue": "平均客單價",
+      "hourlyTrend": "時段趨勢",
+      "topItems": "熱銷品項",
+      "selectDate": "選擇日期"
+    },
+    "schedule": {
+      "title": "排班管理",
+      "morning": "早班",
+      "evening": "晚班",
+      "selectEmployee": "選擇員工",
+      "selectShift": "選擇班別"
+    },
+    "salary": {
+      "title": "薪資管理",
+      "totalHours": "總工時",
+      "hourlyWage": "時薪",
+      "grossSalary": "應發薪資",
+      "export": "匯出薪資條"
+    }
+  },
+  "pos": {
+    "title": "POS結帳",
+    "tableStatus": "桌位狀態",
+    "hasOrder": "有訂單",
+    "noOrder": "空桌",
+    "checkout": "結帳",
+    "total": "總計",
+    "paidAmount": "收款金額",
+    "change": "找零",
+    "clockIn": "上班打卡",
+    "clockOut": "下班打卡",
+    "clockedIn": "已打卡上班",
+    "clockedOut": "已打卡下班",
+    "notClockedIn": "尚未打卡"
+  },
+  "customer": {
+    "menu": "菜單",
+    "cart": "購物車",
+    "addToCart": "加入購物車",
+    "viewCart": "查看購物車",
+    "submitOrder": "送出訂單",
+    "orderConfirm": "訂單確認",
+    "orderNumber": "訂單編號",
+    "orderSubmitted": "訂單已送出",
+    "tableNumber": "桌號",
+    "items": "項",
+    "quantity": "數量"
+  },
+  "employee": {
+    "myHours": "我的工時",
+    "mySchedule": "我的班表",
+    "thisMonth": "本月",
+    "totalHours": "總工時",
+    "estimatedSalary": "預估薪資",
+    "date": "日期",
+    "clockIn": "上班時間",
+    "clockOut": "下班時間",
+    "hoursWorked": "工時"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "confirm": "Confirm",
+    "back": "Back",
+    "search": "Search",
+    "loading": "Loading...",
+    "noData": "No Data",
+    "success": "Success",
+    "error": "Error",
+    "logout": "Logout"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "employees": "Employees",
+    "tables": "Tables",
+    "menu": "Menu",
+    "qrcode": "QR Code",
+    "dailyReport": "Daily Report",
+    "monthlyReport": "Monthly Report",
+    "schedule": "Schedule",
+    "salary": "Salary",
+    "pos": "POS",
+    "myHours": "My Hours",
+    "mySchedule": "My Schedule"
+  },
+  "auth": {
+    "selectEmployee": "Select Identity",
+    "login": "Login",
+    "welcome": "Welcome"
+  },
+  "admin": {
+    "employee": {
+      "title": "Employee Management",
+      "name": "Name",
+      "role": "Role",
+      "hourlyWage": "Hourly Wage",
+      "status": "Status",
+      "owner": "Owner",
+      "staff": "Staff",
+      "active": "Active",
+      "archived": "Archived",
+      "addEmployee": "Add Employee",
+      "editEmployee": "Edit Employee",
+      "archive": "Archive"
+    },
+    "table": {
+      "title": "Table Settings",
+      "tableNumber": "Table Number",
+      "addTable": "Add Table",
+      "batchAdd": "Batch Add",
+      "count": "Count",
+      "startFrom": "Start From"
+    },
+    "menu": {
+      "title": "Menu Management",
+      "name": "Item Name",
+      "price": "Price",
+      "category": "Category",
+      "available": "Available",
+      "unavailable": "Unavailable",
+      "addItem": "Add Item",
+      "editItem": "Edit Item"
+    },
+    "qrcode": {
+      "title": "Table QR Codes",
+      "generate": "Generate",
+      "download": "Download",
+      "preview": "Preview"
+    },
+    "report": {
+      "dailyTitle": "Daily Sales Report",
+      "monthlyTitle": "Monthly Sales Report",
+      "totalRevenue": "Total Revenue",
+      "totalOrders": "Total Orders",
+      "avgOrderValue": "Avg Order Value",
+      "hourlyTrend": "Hourly Trend",
+      "topItems": "Top Items",
+      "selectDate": "Select Date"
+    },
+    "schedule": {
+      "title": "Schedule Management",
+      "morning": "Morning",
+      "evening": "Evening",
+      "selectEmployee": "Select Employee",
+      "selectShift": "Select Shift"
+    },
+    "salary": {
+      "title": "Salary Management",
+      "totalHours": "Total Hours",
+      "hourlyWage": "Hourly Wage",
+      "grossSalary": "Gross Salary",
+      "export": "Export Payslip"
+    }
+  },
+  "pos": {
+    "title": "POS Checkout",
+    "tableStatus": "Table Status",
+    "hasOrder": "Has Order",
+    "noOrder": "Empty",
+    "checkout": "Checkout",
+    "total": "Total",
+    "paidAmount": "Amount Paid",
+    "change": "Change",
+    "clockIn": "Clock In",
+    "clockOut": "Clock Out",
+    "clockedIn": "Clocked In",
+    "clockedOut": "Clocked Out",
+    "notClockedIn": "Not Clocked In"
+  },
+  "customer": {
+    "menu": "Menu",
+    "cart": "Cart",
+    "addToCart": "Add to Cart",
+    "viewCart": "View Cart",
+    "submitOrder": "Submit Order",
+    "orderConfirm": "Order Confirmation",
+    "orderNumber": "Order Number",
+    "orderSubmitted": "Order Submitted",
+    "tableNumber": "Table",
+    "items": "items",
+    "quantity": "Qty"
+  },
+  "employee": {
+    "myHours": "My Hours",
+    "mySchedule": "My Schedule",
+    "thisMonth": "This Month",
+    "totalHours": "Total Hours",
+    "estimatedSalary": "Estimated Salary",
+    "date": "Date",
+    "clockIn": "Clock In",
+    "clockOut": "Clock Out",
+    "hoursWorked": "Hours"
+  }
+}
